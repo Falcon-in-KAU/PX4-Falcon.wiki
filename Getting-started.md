@@ -1,3 +1,5 @@
+This is **ALPHA** version of page!!!
+
 ## Getting IDE
 - [Windows x32/x64][ide-win-inst] -  Eclipse with all drivers installed
 
